@@ -120,7 +120,3 @@ Executer les notebooks dans l'ordre suivant :
 
 - `Rapport_MNIST_PMC__AITHAMOU_v3.pdf` : rapport du projet
 - `cahier des charges ML 2025-2026.pdf` : cahier des charges fourni
-
-## Auteur
-
-AITHAMOU Abdessamad
